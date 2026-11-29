@@ -32,7 +32,6 @@
 <img align="right" width="180" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" alt="Cute coding animation"/>
 
 - 🎓 BCA student in Data Science & AI
-- 🎮 Interested in Game Development
 - 🤖 Exploring AI and Machine Learning
 - 🌐 Learning Web Development
 - 🎨 Freelance Graphic Designer
